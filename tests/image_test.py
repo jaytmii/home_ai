@@ -19,7 +19,7 @@ def test_vision(image_path, model="gemma3:12b"):
     
     # Call Ollama
     try:
-        response = requests.post(f"{os.getenv("OLLAMA_URL")}api/generate", json={
+        response = requests.post(f"{os.getenv("OLLAMA_URL")}/api/generate", json={
             "model": model,
             "prompt": "Describe this image in detail. What do you see?",
             "images": [image_data],
